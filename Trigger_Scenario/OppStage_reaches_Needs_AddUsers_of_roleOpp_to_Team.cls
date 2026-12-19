@@ -9,6 +9,7 @@ trigger OpportunityTrigger on Opportunity (before insert, after delete, after up
 public class OpportunityTriggerHandler{
     public static void addTeamMembers(List<Opportunity> newRecords, Map<Id,Opportunity> oldMapRecords){
 
-    List<OpportunityTeamMember> oppMemberList = new List<OpportunityTeamMember>
+    List<OpportunityTeamMember> oppMemberList = new List<OpportunityTeamMember>();
+    L
     }
 }
